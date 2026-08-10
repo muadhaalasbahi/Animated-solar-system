@@ -1,0 +1,49 @@
+body{
+    display: flex;
+    flex-direction: column;
+    background-color: black;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+
+}
+p{
+    color: white;
+    animation: fadein 2s ease forwards;
+}
+ @keyframes fadein{
+0%{opacity: 0;}
+100%{opacity: 1;}
+}
+
+h1{
+    color: white;
+     overflow: hidden;
+white-space: nowrap;
+animation: typing 9s forwards;
+width: 0;
+    }
+
+    @keyframes typing{
+0%{ width: 0;}
+100%{ width: 100%;}
+    }
+
+a{
+    padding: 20px;
+    background-color: white;
+    max-width: fit-content;
+    border-radius: 10px;
+    cursor: pointer;
+    animation:slidein 1.5s  ease forwards ;
+}
+@keyframes slidein{
+    0%{
+        transform: translateX(-100px);
+        opacity: 0;
+    }
+    100%{
+        transform: translateX(0px);
+        opacity: 1;
+    }
+}
