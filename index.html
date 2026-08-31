@@ -1,15 +1,343 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <link rel="stylesheet" href="CSS/index.css" type="text/css">
-    <title>Document</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Library Fine Management</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            background:
+                linear-gradient(rgba(8, 20, 40, 0.90),
+                    rgba(8, 20, 40, 0.90)),
+                url("https://images.unsplash.com/photo-1521587760476-6c12a4b040da");
+
+            background-size: cover;
+            background-position: center;
+        }
+
+        /* MAIN CARD */
+
+        .card {
+            width: 460px;
+            padding: 40px;
+
+            background: rgba(255, 255, 255, 0.97);
+
+            border-radius: 22px;
+
+            box-shadow:
+                0 25px 60px rgba(0, 0, 0, 0.45);
+
+            animation: appear 0.8s ease;
+        }
+
+        /* SCHOOL LOGO */
+
+        .school-logo {
+            width: 75px;
+            height: 75px;
+
+            margin: auto;
+            margin-bottom: 15px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            border-radius: 50%;
+
+            background: #081428;
+
+            border: 4px solid #d4af37;
+
+            color: white;
+
+            font-size: 35px;
+
+            box-shadow:
+                0 8px 20px rgba(0, 0, 0, 0.25);
+        }
+
+        /* HEADER */
+
+        h1 {
+            text-align: center;
+            color: #081428;
+
+            font-size: 30px;
+
+            margin-bottom: 8px;
+        }
+
+        .description {
+            text-align: center;
+
+            color: #777;
+
+            font-size: 14px;
+
+            margin-bottom: 30px;
+        }
+
+        /* INPUT GROUP */
+
+        .input-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+
+            margin-bottom: 8px;
+
+            color: #081428;
+
+            font-size: 14px;
+
+            font-weight: bold;
+        }
+
+        input {
+            width: 100%;
+
+            padding: 15px 16px;
+
+            border: 2px solid #e3e5e8;
+
+            border-radius: 12px;
+
+            font-size: 15px;
+
+            outline: none;
+
+            transition: 0.3s;
+        }
+
+        input::placeholder {
+            color: #aaa;
+        }
+
+        input:focus {
+            border-color: #d4af37;
+
+            box-shadow:
+                0 0 0 4px rgba(212, 175, 55, 0.12);
+        }
+
+        /* BUTTON */
+
+        button {
+            width: 100%;
+
+            padding: 16px;
+
+            margin-top: 5px;
+
+            border: none;
+
+            border-radius: 12px;
+
+            background: linear-gradient(135deg,
+                    #d4af37,
+                    #b8941f);
+
+            color: #081428;
+
+            font-size: 16px;
+
+            font-weight: bold;
+
+            cursor: pointer;
+
+            transition: 0.3s;
+
+            box-shadow:
+                0 8px 20px rgba(212, 175, 55, 0.3);
+        }
+
+        button:hover {
+            transform: translateY(-3px);
+
+            box-shadow:
+                0 12px 25px rgba(212, 175, 55, 0.45);
+        }
+
+        button:active {
+            transform: translateY(0);
+        }
+
+        /* FOOTER */
+
+        .footer {
+            text-align: center;
+
+            margin-top: 25px;
+
+            color: #999;
+
+            font-size: 12px;
+        }
+
+        /* ANIMATION */
+
+        @keyframes appear {
+
+            from {
+                opacity: 0;
+
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+
+                transform: translateY(0);
+            }
+
+        }
+
+        /* MOBILE */
+
+        @media (max-width: 500px) {
+
+            .card {
+                width: 90%;
+
+                padding: 30px 25px;
+            }
+
+            h1 {
+                font-size: 26px;
+            }
+
+        }
+    </style>
 </head>
+
 <body>
-   <div>
-     <h1>Welcome To Space Travel Agency</h1>
-     </div>
-    <p>Explore planets beyond imagination</p>
-    <a href="planet.html"    target="_blank"> Explore Planet 🚀</a>
+
+    <div class="card">
+
+        <!-- SCHOOL LOGO -->
+
+        <div class="school-logo">
+            🏫
+        </div>
+
+
+        <h1>Library Fine</h1>
+
+        <p class="description">
+            Library Fine Management System
+        </p>
+
+
+  
+
+            <!-- STUDENT -->
+
+            <div class="input-group">
+
+                <label>
+                    Student Name
+                </label>
+
+                <input type="text" id="studentName" placeholder="Enter student name" required>
+
+            </div>
+
+
+            <!-- GRADE -->
+
+            <div class="input-group">
+
+                <label>
+                    Grade
+                </label>
+
+                <input type="text" id="grade" placeholder="Enter the grade" required>
+
+            </div>
+
+
+            <!-- BOOK -->
+
+            <div class="input-group">
+
+                <label>
+                    Book Name
+                </label>
+
+                <input type="text" id="bookName" placeholder="Enter book name" required>
+
+            </div>
+
+
+
+
+            <div class="input-group">
+
+                <label>
+                    days late
+                </label>
+
+                <input type="text" id="dayslate" placeholder="Enter days late">
+
+            </div>
+
+
+            <!-- BUTTON -->
+
+            <button onclick="checkfine()">
+                Calculate Fine
+            </button>
+            <h2 id="result"></h2>
+   
+
+
+        <div class="footer">
+            © 2026 Library Management System
+        </div>
+
+    </div>
+    <script>
+        function checkfine() {
+            let student = document.getElementById("studentName").value;
+            let grade = document.getElementById("grade").value;
+            let bookName = document.getElementById("bookName").value;
+            let days = Number(document.getElementById("dayslate").value)
+            let result = document.getElementById("result")
+
+            let fine = 0;
+            if (days > 0) {
+                fine = days * 2
+            }
+
+            result.innerHTML =
+                "Student Name: " + student + "<br>" +
+                "Grade: " + grade + "<br>" +
+                "Book: " + bookName + "<br>" +
+                "Days Late: " + days + "<br>" +
+                "Fine: $" + fine;
+        }
+    </script>
 
 </body>
+
 </html>
